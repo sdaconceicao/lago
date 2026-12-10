@@ -9,6 +9,7 @@ Serena is the project coding agent for this repo (`lago`, TypeScript LSP). Prefe
 **Find code (unknown name):** Serena `search_for_pattern`, then symbolic tools. For repo-wide "how does X work" / ranked context, use jCodeMunch (`route` / `order`).
 
 **Edit:**
+
 - Whole symbol (function/class): `replace_symbol_body`, `insert_before_symbol`, `insert_after_symbol`
 - Rename / unused delete: `rename_symbol`, `safe_delete_symbol`
 - Few lines inside a symbol: `replace_content` (regex wildcards OK)

@@ -15,7 +15,6 @@ This rule works with:
 4. **Predictable Naming** - Use consistent naming conventions
 5. **Avoid important overrides** - Only use if there is no other option
 
-
 ## Public token contract
 
 The [public token reference](../../src/stories/DesignTokens/Reference.mdx) defines

@@ -128,11 +128,11 @@
      * against a toned fill. A selected button keeps the tint ring, because the
      * tint is what it is filled with. */
     &:where(
-        [data-variant="info"],
-        [data-variant="success"],
-        [data-variant="warning"],
-        [data-variant="error"]
-      ) {
+      [data-variant="info"],
+      [data-variant="success"],
+      [data-variant="warning"],
+      [data-variant="error"]
+    ) {
       --focus-ring-color: oklch(from var(--_button-color) 45% c h);
     }
 
@@ -157,12 +157,12 @@
      * system colour for a selected control, but a toned button is not selected,
      * so it should fall through to the plain ButtonFace treatment. */
     &:where(
-        [data-selected],
-        [data-variant="info"],
-        [data-variant="success"],
-        [data-variant="warning"],
-        [data-variant="error"]
-      ) {
+      [data-selected],
+      [data-variant="info"],
+      [data-variant="success"],
+      [data-variant="warning"],
+      [data-variant="error"]
+    ) {
       --button-background: oklch(from var(--_button-color) 55% c h);
       --button-border: oklch(from var(--_button-color) 50% c h);
       --button-gradient: var(--_button-border);
