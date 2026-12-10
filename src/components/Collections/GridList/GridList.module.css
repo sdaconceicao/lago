@@ -18,8 +18,8 @@
   }
 
   &[data-layout="grid"]:not(:has(:global(.react-aria-GridListSection))):not(
-      [data-empty]
-    ) {
+    [data-empty]
+  ) {
     display: grid;
     grid-auto-rows: min-content;
 

@@ -12,6 +12,7 @@ Read [docs/development/ARCHITECTURE.md](docs/development/ARCHITECTURE.md) before
 dependencies, package exports, or the library build.
 
 Before editing:
+
 1. Read the standards relevant to the task.
 2. Inspect existing implementations.
 3. Follow established patterns unless the task

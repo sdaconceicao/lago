@@ -133,8 +133,8 @@
       }
 
       &[data-selected]:is(td:first-child > *, [aria-disabled] + td > *):not(
-          [data-selection-start]
-        )::before {
+        [data-selection-start]
+      )::before {
         inset-inline-start: 0;
         border-start-start-radius: 9999px;
         border-end-start-radius: 9999px;
@@ -152,8 +152,8 @@
       }
 
       &[data-selected]:is(td:last-child > *, td:has(+ [aria-disabled]) > *):not(
-          [data-selection-end]
-        )::before {
+        [data-selection-end]
+      )::before {
         inset-inline-end: 0;
         border-end-end-radius: 9999px;
         border-start-end-radius: 9999px;
