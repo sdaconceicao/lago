@@ -3,7 +3,7 @@
   "version": "0.11.0",
   "type": "module",
   "license": "MIT",
-  "packageManager": "pnpm@12.1.0",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "build": "vite build --config vite.build.config.ts",
     "size": "node scripts/bundle-size.mjs check",
